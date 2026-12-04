@@ -1,0 +1,94 @@
+extends _blog.pug
+
+block append subtitle
+  | Year 4 recap
+
+block content
+  h2 Year 4 recap
+  +news_header('2026-12-04', 'gamesir_collab', '')
+
+  h3 GameSir x Input Labs collab
+  p The most #[em uplifting news] of this year is that we started a #[em partnership with GameSir], which helps Input Labs to stay afloat, but also validates the work we have been doing for a long time now.
+  p This collab is also an opportunity for #[em more people] to be exposed and convinced about the #[em advantages of gyro] as input method.
+  p Read a bit more about the #[+a('gamesir_collab') GameSir x Input Labs collab] in a previous blog post.
+  p The #[em new info] we can share about the collab is that the #[em Tarantula Ultra controller will be presented in CES 2027] next month, and there will be a demo unit there, so the mystery of the final shape and arrangement of buttons will be finally unveiled! 👀
+
+  +figure(
+    '',
+    'GameSir Tarantula Ultra - Input Labs edition <br/>(design not final)',
+    '/static/blog/gamesir-input-labs-proto.jpg',
+    'medium inline nobottommargin',
+  )
+  +figure(
+    '',
+    'CES 2027 GameSir lineup<br/>"The age of Ultra"',
+    '/static/blog/ces-2027.jpg',
+    'medium inline nobottommargin',
+  )
+
+  hr
+  h3 Failed Alpakka 2 crowfunding
+  p 2026 has been a year of extreme ups and downs, including a #[em massive letdown] with the failed Alpakka campaign. Not gonna lie... it was an unexpected blow, and recovering mentally took a toll.
+  p You can read more about it in the #[+a('alpakka_2_crowdfunding_fail') crowdfunding fail] blog post.
+
+  hr
+  h3 Kapybara functional prototype
+  p A goal we set ourselves during last year was having the Kapybara in a usable state, so during 2026 we managed to create the first iteration of the #[em Kapybara electronics] (PCB + Marmota module), the first iteration of the #[em 3D printed parts] (case and buttons), and #[em.wrap firmware support].
+  p When we put all of these together, we finally have a functional #[em Kapybara prototype!]
+
+  +figure(
+    '',
+    'Kapybara functional prototype<br/>Top',
+    '/static/blog/kapybara-fp1a.jpg',
+    'medium inline nobottommargin',
+  )
+  +figure(
+    '',
+    'Kapybara functional prototype<br/>Bottom',
+    '/static/blog/kapybara-fp1b.jpg',
+    'medium inline nobottommargin',
+  )
+
+  p Some stuff is #[em still missing] in this prototype:
+  ul
+    li Missing home button.
+    li Missing final thumbstick caps (these are reused from the Alpakka for now).
+    li Missing finger strap / clips.
+
+  p But even with these omissions, this puppy is already #[em able to play games].
+
+  hr
+  h3 Shipping parts to the United States again
+  p Previously we explained the situation regarding shipping from #[em Europe to the USA], which some more details in the #[+a('report_31') Progress report #31].
+  p Long story short, during summer we were able to ship again to the US via #[em DHL] (Deutsche Post), which is arguibly very expensive. But now #[em Posti] (Finland postal service) also resumed their service, so we have a new alternative on the table.
+  p We hope these will translate into #[em cheaper and simpler] shipping for the people using Input Labs' shop, but we are still testing the available options.
+
+  hr
+  h3 Mixed Input DB
+  p The old database on Input Labs' website was repurposed a the new #[+a(org.db) Mixed Input database]. With the goal of having a solution similar to #[em ProtonDB] or #[em WineHQ], since this aspect of input is poorly documented on #[em PCGamingWiki].
+  p Currently with #[em 204 entries], we hope that the simplicity of the format encourages the gyro community to submit new entries.
+
+  +figure(
+    '',
+    'Mixed Input DB example search',
+    '/static/blog/mixed-input-db.png',
+    'medium inline nobottommargin',
+  )
+  +figure(
+    '',
+    'Tiers',
+    '/static/blog/mixed-input-db-tiers.png',
+    'medium inline nobottommargin',
+  )
+
+  hr
+  h3 Plans and wishes for 2027
+  ul
+    li Doing a last round of testing for the Kapybara, distributing functional prototypes along #[em Kapybara testers] again.
+    li Hopefully having the #[em Kapybara DIY kit] available in the shop.
+    li We are reworking the #[em Alpakka 2 concept #[i (this time is personal)]], and maybe it will be back during next year?
+    li #[em More collabs], and more licensing deals for our gyro-related tech.
+
+
+  hr
+  p Thanks for the support! 🤍 <br>- Marcos and Michael
