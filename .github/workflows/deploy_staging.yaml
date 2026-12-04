@@ -1,19 +1,15 @@
 name: Deploy staging
 
 on:
-  pull_request_target:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   deploy_staging:
     runs-on: ubuntu-latest
     environment: staging
     steps:
-      - uses: actions/checkout@v2
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           cache: 'npm'
       - run: npm ci
