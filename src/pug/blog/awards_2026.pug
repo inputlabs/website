@@ -1,0 +1,46 @@
+extends _blog.pug
+
+block append subtitle
+  | Best video game input award 2026
+
+block content
+  h2 Best video game input award 2026 goes to...
+  +news_header('2026-12-23', 'recap_year_4', '')
+
+  h3 Far Far West
+  +figure(
+    '',
+    'Far Far West',
+    '/static/blog/far-far-west-cover.jpg',
+    'medium inline nobottommargin',
+  )
+  +figure(
+    '',
+    'Award trophy',
+    '/static/blog/far-far-west-trophy.jpg',
+    'medium inline nobottommargin',
+  )
+
+  p Far Far West features flawless #[+a(org.db) mixed input] (being able to use keyboard, mouse, and gamepad simultaneously), while also allowing the player to #[em lock UI prompts] (including locking into keyboard&mouse), easy-to-use #[em control mapping] in a single page for all devices, inner and outer thumbstick deadzones, acceleration curves, and more.
+
+  p For all these achievements, the award goes to #[+ax('https://www.evilraptor.com/') Evil Raptor], developers of #[+ax('https://store.steampowered.com/app/3124540/Far_Far_West/') Far Far West], congratulations!
+
+  +figure(
+    '',
+    'Control settings',
+    '/static/blog/far-far-west-screen-1.jpg',
+    'medium inline nobottommargin',
+  )
+  +figure(
+    '',
+    'Control mapping',
+    '/static/blog/far-far-west-screen-2.jpg',
+    'medium inline nobottommargin',
+  )
+
+  p The trophy is a #[em 3D-printed] piece, with an actual metal plate, designed #[em by humans] with love. The hand is a voxelized version of the classic #[em hand mouse cursor], chosen because the relevance of mouse in the history of input, and being a #[em representation of human input] and accessibility. We will send the trophy to Evil Raptor's offices shortly.
+
+  p Again, #[em congratulations] on making this hobby and this industry better.
+
+  hr
+  p Thanks for the support! 🤍 <br>- Michael and Marcos
